@@ -1,0 +1,35 @@
+{
+  "name": "ioBroker",
+  "id": "iobroker",
+  "available": true,
+  "short_desc": "ioBroker - Smart Home automation platform",
+  "author": "buanet",
+  "port": 8081,
+  "categories": [
+    "automation",
+    "utilities"
+  ],
+  "description": "ioBroker is an open-source platform for smart home and IoT. A central hub for hundreds of adapters (Zigbee, MQTT, Homematic, devices from many vendors) with its own web interface, scripting engine and visualization. Based on the widely used buanet/iobroker Docker image.",
+  "tipi_version": 1,
+  "version": "v10.0.0",
+  "source": "https://github.com/buanet/iobroker-docker",
+  "exposable": true,
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1745082405284,
+  "updated_at": 1745674974072,
+  "dynamic_config": true,
+  "form_fields": [
+    {
+      "type": "number",
+      "label": "Web UI port (vis/holidays, default 8082)",
+      "max": 65535,
+      "min": 1024,
+      "required": false,
+      "placeholder": "8082",
+      "env_variable": "IOB_WEB_PORT"
+    }
+  ]
+}
