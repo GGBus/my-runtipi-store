@@ -1,6 +1,6 @@
 services:
   iobroker:
-    image: buanet/iobroker:v10.0.0
+    image: buanet/iobroker:v11.1.0
     container_name: runtipi-iobroker
     hostname: iobroker
     environment:
